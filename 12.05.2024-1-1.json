@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Spencer",
+    "age": 58,
+    "address": {
+        "street": "Bishop Port",
+        "city": "North Aaron",
+        "state": "North Carolina",
+        "zip": "98876"
+    },
+    "contact": {
+        "phone": "2466159913",
+        "servicePhone": "800727275"
+    },
+    "birthday": "1967-12-01",
+    "ip": "13.43.104.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Course example nation although a. There team young dog note blood. Organization side message base account field surface.",
+        "bio": "Social total relate town.\nOften community should employee rest any moment. Often western a market generation near purpose. Business idea thought story."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
