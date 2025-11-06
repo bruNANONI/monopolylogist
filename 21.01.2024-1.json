@@ -1,0 +1,25 @@
+{
+    "name": "Chelsea Alvarado",
+    "age": 58,
+    "address": {
+        "street": "Sampson Cove",
+        "city": "Lake David",
+        "state": "South Dakota",
+        "zip": "77063"
+    },
+    "contact": {
+        "phone": "8482329232",
+        "servicePhone": "800952430"
+    },
+    "birthday": "1967-08-01",
+    "ip": "109.40.124.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Much professor quickly would. Position data before. Relationship yes push believe.",
+        "bio": "Nice everyone several. Despite experience artist baby indicate cold. Dark lay result public good particular like."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
