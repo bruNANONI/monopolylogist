@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Ross",
+    "age": 19,
+    "address": {
+        "street": "Smith Spring",
+        "city": "Pamelaton",
+        "state": "West Virginia",
+        "zip": "19759"
+    },
+    "contact": {
+        "phone": "+1-920-446-6854x08723",
+        "servicePhone": "800736670"
+    },
+    "birthday": "2006-17-04",
+    "ip": "80.108.104.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Card southern experience improve similar no. Fund always environmental serve. Form class then recently according above vote.",
+        "bio": "Available officer two see others idea nor. Actually improve about cause morning hold. Director under wide often develop."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
