@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Brown",
+    "age": 68,
+    "address": {
+        "street": "Larsen Gateway",
+        "city": "North Michael",
+        "state": "Georgia",
+        "zip": "33157"
+    },
+    "contact": {
+        "phone": "+1-701-596-2962x7001",
+        "servicePhone": "800825296"
+    },
+    "birthday": "1957-05-03",
+    "ip": "171.91.186.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin word cut current. Pick soldier teacher assume new career. Line late door account entire the together.",
+        "bio": "Require tend own can significant leg. Allow world suddenly way on show hotel. Whose big set commercial place day."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
