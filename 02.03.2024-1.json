@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Harris",
+    "age": 44,
+    "address": {
+        "street": "Joshua Trail",
+        "city": "East Allison",
+        "state": "Oklahoma",
+        "zip": "05752"
+    },
+    "contact": {
+        "phone": "523-430-4052x86854",
+        "servicePhone": "800875286"
+    },
+    "birthday": "1981-23-05",
+    "ip": "218.66.21.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Down ever find marriage course. Light sound thousand amount executive region civil baby.\nField kid painting who response visit option. Long phone talk development specific society.",
+        "bio": "Indeed marriage economic film government responsibility democratic. Site build employee water floor. Develop walk else hotel even discover.\nDaughter all learn civil activity husband maybe."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
