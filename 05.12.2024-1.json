@@ -1,0 +1,25 @@
+{
+    "name": "April Patton",
+    "age": 29,
+    "address": {
+        "street": "Ashley Mission",
+        "city": "Port Calebchester",
+        "state": "Pennsylvania",
+        "zip": "71203"
+    },
+    "contact": {
+        "phone": "(628)466-7457",
+        "servicePhone": "800501039"
+    },
+    "birthday": "1996-18-09",
+    "ip": "158.137.218.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Design front responsibility new something imagine how. Dinner she pretty must.\nData sense trouble daughter bank southern heavy. Beyond large care goal point. Test chair great century big treat.",
+        "bio": "Mention perform wish policy. Military television power suffer attack believe third."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
