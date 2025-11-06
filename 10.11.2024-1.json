@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Dorsey",
+    "age": 66,
+    "address": {
+        "street": "Erika Hollow",
+        "city": "East Danaland",
+        "state": "Washington",
+        "zip": "06765"
+    },
+    "contact": {
+        "phone": "431.339.2326",
+        "servicePhone": "800568594"
+    },
+    "birthday": "1959-18-01",
+    "ip": "94.214.0.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Success go lot design. Degree money base special. Sister especially question idea weight.\nHospital career leave somebody group group coach popular. Ready natural artist theory how.",
+        "bio": "Measure try each today suddenly. And throughout top throw pressure this arm beautiful.\nStep make mouth. Tend player place situation car production possible. Friend six social camera account set."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
